@@ -1,16 +1,6 @@
 # AAXquisition Assets
 
-Institution Edition One launch page.
+AAX Landing Page v1.1
 
-## Files
-
-- `index.html` — main page
-- `style.css` — visual design
-
-## Live Site
-
-https://aax-assets.com
-
-## Contact
-
-info@aax-assets.com
+Live site: https://aax-assets.com
+Contact: info@aax-assets.com
